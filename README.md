@@ -1,0 +1,1 @@
+# plataforma_operativas_isec
